@@ -3,7 +3,7 @@ permalink: /speakers/
 title: "Invited speaker"
 ---
 
-![Ilaria Tiddi](https://github.com/robontics/robontics.github.io/blob/main/images/IlariaTiddi.jpg?raw=true)
+![Ilaria Tiddi](https://github.com/robontics/robontics.github.io/blob/main/images/tiddi.jpg?raw=true)
 ## Ilaria Tiddi
 
 Ilaria Tiddi is an Assistant Professor in Hybrid Intelligence at the Knowledge in AI (KAI) group of the Vrije Universiteit Amsterdam (NL). Her research focuses on creating systems that generate complex narratives through a combination of semantic technologies, open data and machine learning, applied mostly in scientific and robotics scenarios. She is Editor-in-Chief of the CEUR-WS publication, part of the Steering Committee for the Hybrid Human-AI Conference, and Coordinator of the international Staff Exchange for the Dutch Hybrid Intelligence consortium. Since 2014, she is regularly active in the OCs/PCs of the major venues in the KR field (ISWC/ESWC, HHAI, WWW, CIKM, IJCAI/ECAI).
